@@ -1,0 +1,5 @@
+[
+  { "icon": "wallet", "title": "Give every amount a job", "body": "Enter your monthly income, set a spending limit and split it across categories by fixed amounts or percentages." },
+  { "icon": "speedometer", "title": "Stay inside your limits", "body": "Log what you actually spend and watch progress bars fill. Categories close to their limit are highlighted before you overspend." },
+  { "icon": "git-compare", "title": "Planned vs actual", "body": "Compare what you planned with what you spent, copy last month's budget in one tap, and keep everything on this device." }
+]

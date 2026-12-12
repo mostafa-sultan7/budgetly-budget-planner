@@ -1,0 +1,11 @@
+[
+  { "name": "Housing", "color": "#6366F1", "percent": 30 },
+  { "name": "Food & Groceries", "color": "#F97316", "percent": 15 },
+  { "name": "Transport", "color": "#0EA5E9", "percent": 10 },
+  { "name": "Utilities", "color": "#EAB308", "percent": 8 },
+  { "name": "Health", "color": "#EF4444", "percent": 5 },
+  { "name": "Entertainment", "color": "#A855F7", "percent": 7 },
+  { "name": "Personal", "color": "#EC4899", "percent": 5 },
+  { "name": "Savings", "color": "#22C55E", "percent": 15 },
+  { "name": "Other", "color": "#64748B", "percent": 5 }
+]
